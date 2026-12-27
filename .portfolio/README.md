@@ -4,4 +4,4 @@ Assistente Pessoal Rotineiro (APR) para idosos, com lembretes de medicamentos, e
 
 ## Tags
 
-Java, Assistente Pessoal, Idosos, Projeto Acadêmico
+Java, Android, SQLite, Gradle
